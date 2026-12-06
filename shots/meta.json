@@ -1,7 +1,8 @@
 {
-  "updated": 1796523383,
+  "updated": 1796555618,
   "changed": [],
   "failed": [
+    "clickup.com",
     "airtable.com"
   ]
 }
