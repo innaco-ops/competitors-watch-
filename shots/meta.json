@@ -1,10 +1,7 @@
 {
-  "updated": 1797075749,
-  "changed": [
-    "smartsheet.com"
-  ],
+  "updated": 1797133015,
+  "changed": [],
   "failed": [
-    "clickup.com",
     "airtable.com"
   ]
 }
